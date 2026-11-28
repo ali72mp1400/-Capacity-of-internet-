@@ -1,5 +1,0 @@
-name: Build APK
-on:
-  :
-          name: hajm-apk
-          path: project/app/build/outputs/apk/debug/app-debug.apk
